@@ -13,7 +13,7 @@ Output each population step and how much food is left until it’s game over!
 
 ## Programming language and tech
 Java
-processing 3.4 (with java & java-scripts
+processing 3.4 (with java & java-script)
 
 ## Future features
 - What if some termites could produce food? Add that to the run.
@@ -25,4 +25,4 @@ Eyuel Mekonnen
 
 ## License
 
-this project is for educational and portfolio purposes.
+This project is for educational and portfolio purposes.
